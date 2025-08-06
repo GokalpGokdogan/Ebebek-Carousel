@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Single Page App</title>
+  <link rel="stylesheet" href="gokalp_gokdogan.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body style="width: 100%;">
+ 
+  <div class="product-scroll-wrapper">
+    <button class="scroll-btn left" onclick="scrollProductList('left')">
+      <svg style="margin-right: 5px;" width="40px" height="40px" viewBox="-25.02 -25.02 125.84 125.84" xmlns="http://www.w3.org/2000/svg" fill="#FF8B09" stroke="#FF8B09" stroke-width="10" transform="matrix(-1, 0, 0, 1, 0, 0)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.15160800000000002"></g><g id="SVGRepo_iconCarrier"> <g id="Group_65" data-name="Group 65" transform="translate(-831.568 -384.448)"> <path id="Path_57" data-name="Path 57" d="M833.068,460.252a1.5,1.5,0,0,1-1.061-2.561l33.557-33.56a2.53,2.53,0,0,0,0-3.564l-33.557-33.558a1.5,1.5,0,0,1,2.122-2.121l33.556,33.558a5.53,5.53,0,0,1,0,7.807l-33.557,33.56A1.5,1.5,0,0,1,833.068,460.252Z" fill="#0c2c67"></path> </g> </g></svg>
+    </button>
+    
+
+    <div class="product-viewport">
+      <div class="rec-title">
+        <h1>Sizin için Seçtiklerimiz</h1>
+      </div>
+      <div id="product-list" class="product-container">
+      </div>
+
+    
+    </div>
+    
+    <button class="scroll-btn right" onclick="scrollProductList('right')">
+      <svg style="margin-left: 5px;" width="40px" height="40px" viewBox="-25.02 -25.02 125.84 125.84" xmlns="http://www.w3.org/2000/svg" fill="#FF8B09" stroke="#FF8B09" stroke-width="10"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="Group_65" data-name="Group 65" transform="translate(-831.568 -384.448)"> <path id="Path_57" data-name="Path 57" d="M833.068,460.252a1.5,1.5,0,0,1-1.061-2.561l33.557-33.56a2.53,2.53,0,0,0,0-3.564l-33.557-33.558a1.5,1.5,0,0,1,2.122-2.121l33.556,33.558a5.53,5.53,0,0,1,0,7.807l-33.557,33.56A1.5,1.5,0,0,1,833.068,460.252Z" fill="#0c2c67"></path> </g> </g></svg>
+    </button>
+  </div>
+  
+
+  <script src="gokalp_gokdogan.js"></script>
+</body>
+</html>

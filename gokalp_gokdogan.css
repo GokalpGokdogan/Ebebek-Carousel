@@ -1,0 +1,163 @@
+.product-scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  justify-self: center;
+  align-self: center;
+  margin-top: 10%;
+}
+
+.product-viewport {
+  overflow: hidden;
+  width: 80%;
+  flex-direction: column;
+  border-radius: 30px;
+  font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.product-container {
+  display: flex;
+  gap: 16px;
+  transition: transform 0.4s ease;
+  will-change: transform;
+  user-select: none;
+  pointer-events: auto;
+  padding: 16px;
+  cursor: pointer;
+
+}
+
+.rec-title {
+  background-color: #FFF5EB;
+  color: orange;
+  padding: 2px 5%;
+}
+
+.product-card {
+  width: 20%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  font-family:Arial, Helvetica, sans-serif;
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  height: 400;
+
+}
+.scroll-btn {
+  background: white;
+  border: none;
+  font-size: 28px;
+  margin: 0 24px;
+  cursor: pointer;
+  z-index: 1;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: orange;
+  background: #FFF5EB;
+
+}
+.product-image {
+  position: relative;
+  width: 100%;
+}
+
+.product-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.product-info {
+  margin-top: 10px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  font-weight: normal;
+  font-size: 12px;
+}
+
+.discount {
+  color: #01A064;
+  font-weight: bold;
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+.add-to-cart {
+  background: #FFF5EB;
+  color: orange;
+  border: none;
+  padding: 12px;
+  width: 95%;
+  border-radius: 32px;
+  margin: 10px auto 0 auto;
+  cursor: pointer;
+  font-weight: bolder;
+  font-size: 500;
+
+  text-decoration: none;
+  display: inline-block;
+
+}
+.price{
+  font-weight: bold;
+  color: #01A064;
+}
+.stars {
+  color: orange;
+  border-radius: 10px;
+}
+
+.like {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  padding: 8px 8px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  align-content: center;
+  justify-content: center;
+  display: flex;  
+}
+
+.like-icon {
+  width: 24px;
+  height: 24px;
+  stroke: orange;
+  fill: orange;
+  transition: fill 0.2s, stroke 0.2s;
+
+  align-self: center;
+  justify-self: center;
+}
+
+
+.reviews{
+  font-weight: bold;
+  color: #888;
+}
